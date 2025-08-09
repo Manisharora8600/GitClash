@@ -1,0 +1,5 @@
+{
+  "name": "gitwar",
+  "description": "Gitwar - Compete with Git",
+  "keywords": ["nodejs", "express", "github", "github-api", "github-profile"]
+}
